@@ -75,7 +75,9 @@ LiveStageMMD-GLKit-GLES2
 
     MMDモデルデータのロード及び描画はMMDAgentのコードを使わせていただきました。
     What is MMDAgent?
-    MMDAgent is a toolkit for building voice interaction systems. This toolkit is released for contributing to the popularization of speech technology. We expect all users to use the toolkit in the manner not offensive to public order and morals.
+    MMDAgent is a toolkit for building voice interaction systems. This toolkit is released for contributing 
+to the popularization of speech technology. We expect all users to use the toolkit in the manner 
+not offensive to public order and morals.
 
        http://www.mmdagent.jp/
 
